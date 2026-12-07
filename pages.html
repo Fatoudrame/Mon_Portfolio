@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWAea1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="boostrap/bootstrap-5.3.0-alpha2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/copiestyle.css">
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <div class="top d-block">
+        <div class="right row">
+            <div class="col">
+                <h3 class="p-4">Fatoumata DRAME</h3>
+            </div>
+            <div class="col">
+                <ul class="liste">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="" class="rubrique" onclick="affichage(event, 'aboutme')">À propos</a></li>
+                    <li><a href="" class="rubrique" onclick="affichage(event, 'service')">Services</a></li>
+                    <li><a href="" class="rubrique" onclick="affichage(event, 'contact')">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <section class="contenu pop row" id="aboutme">
+            <div class="centre container box bordure">
+                <div>
+                    <h2>À propos</h2>
+                    <h3>Profil</h3>
+                    <div class="d-flex">
+                        <div>
+                            <p>
+                                Je suis une jeune femme curieuse, déterminée et passionnée par l’informatique.
+                                Depuis mon plus jeune âge, je m’intéresse à ce domaine, mais c’est au lycée, lorsque
+                                j’ai découvert la programmation, que cette curiosité s’est transformée en véritable passion.
+                                Depuis, je prends plaisir à développer mes connaissances et à renforcer mes compétences
+                                dans ce domaine en constante évolution. Après une première année en sciences de gestion,
+                                j’ai progressivement orienté mon projet vers l’informatique, un domaine qui correspond
+                                davantage à mes centres d’intérêt et à mes objectifs professionnels. Ce qui me plaît dans
+                                l’informatique, c’est la
+                                possibilité de transformer une idée en une solution concrète grâce à la créativité et
+                                à la programmation.
+                            </p>
+                        </div>
+                        <div>
+                            <img src="images/fatou_profil.jpg" alt="Portrait de Fatoumata Dramé" class="imageprofile">
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="opencv()" class="btn btn-primary">
+                        Ouvrir mon CV
+                    </button>
+
+                    <div class="divider"></div>
+                    <div class="dividercol"></div>
+
+                    <div>
+                        <h3>Fiche d’identité</h3>
+                        <div class="row">
+                            <div class="col">
+                                <h4>Informations personnelles :</h4>
+                                <ul>
+                                    <li>Nom complet : <p>DRAME Fatoumata</p></li>
+                                    <li>Âge : <p>26 ans</p></li>
+                                    <li>Profession : <p>Développeuse web full-stack</p></li>
+                                </ul>
+                            </div>
+                            <div class="col">
+                                <h4>Centres d’intérêt</h4>
+                                <ul>
+                                    <li>Nouvelles technologies (intelligence artificielle)</li>
+                                    <li>Littérature</li>
+                                    <li>Activités manuelles (artistiques)</li>
+                                    <li>Développement personnel</li>
+                                    <li>Voyage</li>
+                                    <li>Philosophie</li>
+                                    <li>Entrepreneuriat</li>
+                                    <li>Écologie</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="divider"></div>
+                    <div class="row p-3">
+                        <h4>Mes compétences</h4>
+                        <p>Techniques de conception et de modélisation de sites Internet :</p>
+                        <ul class="row pt-3 list-unstyled">
+                            <li class="col">
+                                <h5>Logiciels de conception :</h5>
+                                <ul>
+                                    <li>Figma</li>
+                                    <li>Canva</li>
+                                </ul>
+                            </li>
+                            <li class="col">
+                                <h5>Langages de programmation :</h5>
+                                <ul>
+                                    <li>Intégration (HTML/CSS)</li>
+                                    <li>JavaScript</li>
+                                    <li>PHP</li>
+                                    <li>Administration de bases de données (SQL)</li>
+                                </ul>
+                            </li>
+                            <li class="col">
+                                <h5>Framework :</h5>
+                                <ul>
+                                    <li>Symfony</li>
+                                    <li>Bootstrap</li>
+                                </ul>
+                            </li>
+                            <li class="col">
+                                <h5>CMS :</h5>
+                                <ul>
+                                    <li>WordPress</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="divider"></div>
+                    <div class="row p-5">
+                        <div>
+                            <h3 class="borderh px-25 tc">Expérience professionnelle</h3>
+                        </div>
+                        <ul>
+                            <li>
+                                <p>Août à novembre 2021 — Saba Academy, monitrice.</p>
+                                <ul>
+                                    <li>Assurer la surveillance et la sécurité des enfants</li>
+                                    <li>Organiser et encadrer des activités ludiques et éducatives</li>
+                                    <li>Accompagner les enfants dans leurs activités quotidiennes</li>
+                                    <li>Veiller au respect des règles de vie en groupe</li>
+                                    <li>Participer au bon déroulement des activités</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <h3>Parcours scolaire</h3>
+                        <ul>
+                            <li>2019-2020</li>
+                            <p>Première année de licence en sciences de gestion, ISPRIC / Bamako, Mali.</p>
+                            <li>2014-2015</li>
+                            <p>Baccalauréat en lettres et langues, Lycée Elhadj Karim Traoré / Bamako, Mali.</p>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contenu pop row" id="service">
+            <div class="centre container box bordure">
+                <div class="row">
+                    <div>
+                        <h2>Services</h2>
+                        <div class="divider"></div>
+                        <div class="dividercol"></div>
+                        <div>
+                            <h4>Mon approche</h4>
+                            <div class="row">
+                                <div class="col">
+                                    <div>
+                                        <ul>
+                                            <li>Compréhension approfondie des besoins :</li>
+                                            <p>
+                                                Avant de commencer tout projet, je m’efforce de comprendre pleinement vos
+                                                besoins et vos objectifs. Cela inclut des discussions approfondies pour
+                                                identifier les fonctionnalités essentielles, le public cible et les
+                                                exigences spécifiques.
+                                            </p>
+                                            <li>Collaboration transparente :</li>
+                                            <p>
+                                                Je crois en une communication ouverte et transparente tout au long du
+                                                processus de développement. Cela signifie que je vous tiendrai régulièrement
+                                                informé de l’avancement du projet et que je serai toujours ouverte aux
+                                                questions et aux commentaires.
+                                            </p>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="col"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contenu pop row" id="contact">
+            <div class="centre container box bordure">
+                <div class="row">
+                    <div>
+                        <div class="titre">
+                            <h2>Contact</h2>
+                        </div>
+                        <div class="divider"></div>
+                        <div>
+                            <div class="container">
+                                <div class="well well-sm quick-contact">
+                                    <div class="row">
+                                        <div class="col-md-12">
+                                            <div class="row">
+                                                <div class="col-md-4">
+                                                    <h4 class="title-contact">Retrouvez-moi</h4>
+                                                </div>
+                                                <div class="col-md-4 contact-email">
+                                                    <p>+223 91498047<br>+223 51223226</p>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="row contact row-first">
+                                                        <div class="col-md-6">
+                                                            <a href="http://www.jquery2dotnet.com" class="skype">
+                                                                <i class="fa-brands fa-tiktok"></i>@timadev
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <a href="http://www.jquery2dotnet.com" class="google">
+                                                                <i class="fa-brands fa-github"></i>fatoudr
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="row contact">
+                                                        <div class="col-md-6">
+                                                            <a href="http://www.jquery2dotnet.com" class="linkedin">
+                                                                <i class="fa-brands fa-linkedin"></i>Fatoumata Drame
+                                                            </a>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <a href="http://www.jquery2dotnet.com" class="twitter">
+                                                                <i class="fa-brands fa-discord"></i>tima02536
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <form action="" method="post">
+                                <div class="d-block p-4">
+                                    <label for="email">Entrez votre adresse e-mail</label><br>
+                                    <input type="email" name="email" id="email" required><br>
+                                </div>
+                                <div class="d-block p-4">
+                                    <label for="message">Entrez votre message</label><br>
+                                    <textarea name="message" id="message" required></textarea><br>
+                                </div>
+                                <button type="submit">Envoyer</button>
+                            </form>
+                        </div>
+                        <div class="dividercol"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="d-block">
+        <p>© 2024 Fatoumata DRAME. Tous droits réservés.</p>
+    </footer>
+
+    <script src="css/script.js"></script>
+</body>
+
+</html>
